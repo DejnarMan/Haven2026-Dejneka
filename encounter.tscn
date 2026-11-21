@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://crq4efxyv1nwc"]
+
+[ext_resource type="Texture2D" uid="uid://c7ea3l4klmehm" path="res://sprites/locations/loc_placeholder.png" id="1_ubu8l"]
+
+[node name="Encounter" type="Node2D" unique_id=569277496]
+
+[node name="LocPlaceholder" type="Sprite2D" parent="." unique_id=1177161964]
+texture = ExtResource("1_ubu8l")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=242918690]
