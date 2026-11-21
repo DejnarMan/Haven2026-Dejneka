@@ -10,8 +10,7 @@
 unique_name_in_owner = true
 
 [node name="Encounter" parent="Slime" unique_id=569277496 instance=ExtResource("2_28aoi")]
-position = Vector2(104, 0)
+position = Vector2(140, 0)
 
 [node name="action_map" parent="Slime" unique_id=890610197 instance=ExtResource("3_vvh5c")]
 z_index = -1
-position = Vector2(-5, 5)

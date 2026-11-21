@@ -66,7 +66,7 @@ _data = {
 }
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_15x6k"]
-radius = 14.0
+radius = 31.257
 
 [node name="Slime" type="CharacterBody2D" unique_id=567918286]
 script = ExtResource("1_5jc4t")

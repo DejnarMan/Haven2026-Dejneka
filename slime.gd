@@ -39,33 +39,23 @@ func _physics_process(delta: float) -> void:
 			if get_slide_collision_count() > 0:
 				var collider = get_last_slide_collision()
 				velocity = velocity_now.bounce(collider.get_normal())
-			if not is_on_floor():
-				$Icon.flip_h = false
+			if not is_on_floor() and velocity != Vector2.ZERO:
 				$AnimationPlayer.stop()
 				var angle = snapped(velocity.angle(), PI / 4)
 				var index = wrapi(roundi(angle / (PI / 4)), 0, 8)
 				var index_to_frame = {0:1,1:5,2:0,3:4,4:3,5:6,6:2,7:7,8:1}
 				$Icon.frame = index_to_frame[index]
+			else: $Icon.frame = 8
 			if Input.is_action_just_pressed("aim") and mouse_pointing: 
 				state = "Jumping"
 				starting_mouse_pos = get_global_mouse_position()
 				
 				
 				
-	print(mouse_pointing)
-
-
 func _on_pointer_area_mouse_entered():
 	mouse_pointing = true
-
-
 func _on_pointer_area_mouse_exited():
 	mouse_pointing = false
-
-
-
-
-
 #		"Movement":
 #			$Pointer.visible = false
 #			var velocity_now := velocity
