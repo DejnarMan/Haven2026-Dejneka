@@ -6,11 +6,11 @@
 
 [node name="Root" type="Node2D" unique_id=430412141]
 
+[node name="action_map" parent="." unique_id=890610197 instance=ExtResource("3_vvh5c")]
+z_index = -1
+
 [node name="Slime" parent="." unique_id=567918286 instance=ExtResource("1_pq8q7")]
 unique_name_in_owner = true
 
 [node name="Encounter" parent="Slime" unique_id=569277496 instance=ExtResource("2_28aoi")]
 position = Vector2(140, 0)
-
-[node name="action_map" parent="Slime" unique_id=890610197 instance=ExtResource("3_vvh5c")]
-z_index = -1

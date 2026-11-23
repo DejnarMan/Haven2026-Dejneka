@@ -1,5 +1,22 @@
 [gd_scene format=3 uid="uid://dtom3cnsiu4ly"]
 
+[ext_resource type="Script" uid="uid://mnjwolahkbiq" path="res://action.gd" id="1_gjv8x"]
+[ext_resource type="Texture2D" uid="uid://cl7y2gwstau8r" path="res://sprites/SLime_all001.png" id="2_8ov6p"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_15x6k"]
+radius = 13.038404
+
 [node name="Action" type="Node2D" unique_id=1701105248]
+script = ExtResource("1_gjv8x")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1546196052]
+texture = ExtResource("2_8ov6p")
+hframes = 8
+vframes = 8
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1747404812]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1628142011]
+shape = SubResource("CircleShape2D_15x6k")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

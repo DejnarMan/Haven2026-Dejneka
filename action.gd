@@ -1,6 +1,5 @@
 extends Node2D
 var type
-var shape = $Area2D/CollisionShape2D.shape
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	match type:
