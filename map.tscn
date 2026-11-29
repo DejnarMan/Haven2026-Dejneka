@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://2i40l6ds35ry"]
 
-[ext_resource type="Texture2D" uid="uid://bsejuerayegcy" path="res://sprites/Sprite-0030.png" id="1_c7s6e"]
+[ext_resource type="Texture2D" path="res://sprites/Sprite-0030.png" id="1_c7s6e"]
 [ext_resource type="Script" uid="uid://b4dv07dsikwpl" path="res://random_event.gd" id="2_wijl4"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e0fjy"]
