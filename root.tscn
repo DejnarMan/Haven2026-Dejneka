@@ -27,9 +27,17 @@ position = Vector2(-140, 0)
 unique_name_in_owner = true
 position = Vector2(-140, 0)
 
+<<<<<<< HEAD
 [node name="Encounter" parent="Slime" unique_id=569277496 instance=ExtResource("2_28aoi")]
 position = Vector2(140, 0)
 
 [node name="map_window" parent="Slime" unique_id=784988639 instance=ExtResource("4_28aoi")]
 unique_name_in_owner = true
 position = Vector2(140, 0)
+=======
+[node name="map_part_1" parent="." unique_id=684138518 instance=ExtResource("5_jnlp7")]
+offset_left = -48.0
+offset_top = -118.0
+offset_right = -48.0
+offset_bottom = -118.0
+>>>>>>> 05b1cb5 ( still tring to add a map)
