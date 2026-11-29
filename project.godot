@@ -10,9 +10,14 @@ config_version=5
 
 [application]
 
+<<<<<<< HEAD
 config/name="Everythink is slime"
 run/main_scene="uid://bu54sxua0ykhk"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+=======
+config/name="New Game Project"
+config/features=PackedStringArray("4.7", "Mobile")
+>>>>>>> d211852 (Revert "Rattus fully added")
 config/icon="res://icon.svg"
 
 [display]
