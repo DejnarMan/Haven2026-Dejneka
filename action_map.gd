@@ -21,6 +21,7 @@ func _ready():
 	create_boulders()
 	generate_actions()
 	create_action()
+	%map_window.copy_action_map()
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 	pass
@@ -56,6 +57,10 @@ func generate_actions():
 		var buffer_list = []
 		while true:
 			var rnd_action_angle = rnd.randf_range(-PI/4,PI/4)
+			match action[-1]:
+				"up": rnd_action_angle += PI/2
+				"down": rnd_action_angle += PI
+				"left": rnd_action_angle += 3*PI/2
 			var action_pos = Vector2(cos(rnd_action_angle),sin(rnd_action_angle))*action[1]
 			if is_position_free_action(action_pos,5):
 				buffer_list = action

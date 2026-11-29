@@ -17,8 +17,9 @@ var mouse_pointing = false
 func _ready() -> void:
 	add_to_group("slime")
 func _physics_process(delta: float) -> void:
-
 	match state:
+		"Paused":
+			pass
 		"Jumping":
 			$Pointer.visible = true
 			mouse_pos = get_global_mouse_position()

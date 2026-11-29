@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bxl8iqdrqos6c"]
+
+[ext_resource type="Script" uid="uid://boyt1we7aaoe3" path="res://action_map_map.gd" id="1_pwod3"]
+[ext_resource type="Texture2D" uid="uid://cfma6k8lpo236" path="res://sprites/locations/background_3.png" id="2_wcfb3"]
+
+[node name="action_map_map" type="Node2D" unique_id=606551339]
+script = ExtResource("1_pwod3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=824064171]
+z_index = -10
+offset_left = -1517.0
+offset_top = -1198.0
+offset_right = 1630.0
+offset_bottom = 1343.0
+texture = ExtResource("2_wcfb3")
+stretch_mode = 1
+
+[node name="Spawn" type="Marker2D" parent="." unique_id=1132554167]
+rotation = 0.27925268
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1217439402]

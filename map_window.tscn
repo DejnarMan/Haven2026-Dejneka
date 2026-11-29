@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://b5baaduk10vf6"]
+
+[ext_resource type="Script" uid="uid://boyt1we7aaoe3" path="res://action_map_map.gd" id="1_fjx8m"]
+[ext_resource type="Texture2D" uid="uid://byqns6jiylp5t" path="res://icon.svg" id="1_qei4y"]
+[ext_resource type="Texture2D" uid="uid://cfma6k8lpo236" path="res://sprites/locations/background_3.png" id="3_fjx8m"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_28aoi"]
+viewport_path = NodePath("SubViewportContainer/SubViewport")
+
+[node name="map_window" type="Node2D" unique_id=784988639]
+script = ExtResource("1_fjx8m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=640215998]
+position = Vector2(-2, 1.9999847)
+scale = Vector2(5.21875, 2.9531248)
+texture = ExtResource("1_qei4y")
+
+[node name="SubViewportContainer" type="TextureRect" parent="." unique_id=1936238868]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -165.0
+offset_right = 300.0
+offset_bottom = 165.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_28aoi")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=977466722]
+handle_input_locally = false
+snap_2d_transforms_to_pixel = true
+snap_2d_vertices_to_pixel = true
+canvas_item_default_texture_filter = 0
+oversampling = false
+size = Vector2i(1200, 660)
+render_target_update_mode = 4
+
+[node name="action_map_map" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=287061722]
+
+[node name="TextureRect" type="TextureRect" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=1884696730]
+z_index = -10
+offset_left = -1517.0
+offset_top = -1198.0
+offset_right = 1630.0
+offset_bottom = 1343.0
+texture = ExtResource("3_fjx8m")
+stretch_mode = 1
+
+[node name="Spawn" type="Marker2D" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=1240929846]
+rotation = 0.27925268
+
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=713075401]
+unique_name_in_owner = true

@@ -3,14 +3,22 @@
 [ext_resource type="PackedScene" uid="uid://bhyctoxdkruw4" path="res://slime.tscn" id="1_pq8q7"]
 [ext_resource type="PackedScene" uid="uid://crq4efxyv1nwc" path="res://encounter.tscn" id="2_28aoi"]
 [ext_resource type="PackedScene" uid="uid://cn15pyl70x4bd" path="res://action_map.tscn" id="3_vvh5c"]
+[ext_resource type="PackedScene" uid="uid://b5baaduk10vf6" path="res://map_window.tscn" id="4_28aoi"]
 
 [node name="Root" type="Node2D" unique_id=430412141]
 
 [node name="action_map" parent="." unique_id=890610197 instance=ExtResource("3_vvh5c")]
+unique_name_in_owner = true
 z_index = -1
+position = Vector2(-140, 0)
 
 [node name="Slime" parent="." unique_id=567918286 instance=ExtResource("1_pq8q7")]
 unique_name_in_owner = true
+position = Vector2(-140, 0)
 
 [node name="Encounter" parent="Slime" unique_id=569277496 instance=ExtResource("2_28aoi")]
+position = Vector2(140, 0)
+
+[node name="map_window" parent="Slime" unique_id=784988639 instance=ExtResource("4_28aoi")]
+unique_name_in_owner = true
 position = Vector2(140, 0)
