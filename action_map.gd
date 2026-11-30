@@ -2,6 +2,7 @@ extends Node2D
 var small_boulder  		:= preload("res://small_boulder.tscn")
 var medium_boulder  	:= preload("res://medium_boulder.tscn")
 var action_node			:= preload("res://action.tscn")
+var cloud_node			:= preload("res://cloud.tscn")
 const SMALL_BOULDER_RAD	:= 40
 const MEDIUM_BOULDER_RAD:= 60 
 var rnd 				:= RandomNumberGenerator.new()
@@ -68,9 +69,6 @@ func generate_actions():
 				generated_action_list.append(buffer_list)
 				break
 			else: continue
-		
-		
-		
 		
 
 

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b5baaduk10vf6"]
 
 [ext_resource type="Script" uid="uid://boyt1we7aaoe3" path="res://action_map_map.gd" id="1_fjx8m"]
-[ext_resource type="Texture2D" uid="uid://byqns6jiylp5t" path="res://icon.svg" id="1_qei4y"]
 [ext_resource type="Texture2D" uid="uid://cfma6k8lpo236" path="res://sprites/locations/background_3.png" id="3_fjx8m"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_28aoi"]
@@ -13,7 +12,6 @@ script = ExtResource("1_fjx8m")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=640215998]
 position = Vector2(-2, 1.9999847)
 scale = Vector2(5.21875, 2.9531248)
-texture = ExtResource("1_qei4y")
 
 [node name="SubViewportContainer" type="TextureRect" parent="." unique_id=1936238868]
 anchors_preset = 8

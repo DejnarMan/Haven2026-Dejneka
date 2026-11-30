@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b0sbnlayypyg7"]
+
+[ext_resource type="Texture2D" uid="uid://ckvw35r6doa1t" path="res://sprites/cloud.png" id="1_4rphk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hd7va"]
+radius = 11.0
+
+[node name="Cloud" type="Node2D" unique_id=1396972895]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=640852122]
+texture = ExtResource("1_4rphk")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=197402971]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=949434094]
+shape = SubResource("CircleShape2D_hd7va")

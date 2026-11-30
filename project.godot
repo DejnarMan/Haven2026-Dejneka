@@ -13,7 +13,8 @@ config_version=5
 config/name="Everythink is slime"
 run/main_scene="uid://bu54sxua0ykhk"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://d2x83gjrskwud"
+config/windows_native_icon="res://icon.ico"
 
 [display]
 
