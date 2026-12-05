@@ -1,8 +1,8 @@
 extends Button
 var icons: Array[Texture2D] = [
-	preload("res://sprites/Sprite-0030.png"),
-	preload("res://sprites/Sprite-0031.png"),
-	preload("res://sprites/Sprite-0032.png")
+	preload("res://icon.png"),
+	preload("res://icon.png"),
+	preload("res://icon.png")
 ]
 
 # Called when the node enters the scene tree for the first time.

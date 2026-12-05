@@ -1,0 +1,316 @@
+[gd_scene format=3 uid="uid://cer4bifey6xl0"]
+
+[ext_resource type="Texture2D" uid="uid://d2x83gjrskwud" path="res://icon.png" id="1_id7pt"]
+[ext_resource type="Script" uid="uid://b4dv07dsikwpl" path="res://random_event.gd" id="2_m6juf"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1viog"]
+
+[node name="map" type="Panel" unique_id=579574605]
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 638.0
+offset_bottom = 355.0
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1955247817]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 31.000002
+offset_right = 864.0
+offset_bottom = 955.0
+scale = Vector2(0.6000014, 0.42817777)
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=1833423059]
+material = SubResource("CanvasItemMaterial_1viog")
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/ScrollContainer" unique_id=442197816]
+visibility_layer = 7
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+theme_override_constants/h_separation = 200
+theme_override_constants/v_separation = 277
+columns = 4
+
+[node name="Button" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1163617096]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button2" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1905125071]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button3" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=956508469]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button4" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=715006681]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button5" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=982960179]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button6" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=112058949]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button7" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=2016007024]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button8" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=827820276]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button9" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1475820531]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button10" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=493150522]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button11" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1177925835]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button12" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=411601585]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button13" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=353220783]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button14" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1164804389]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button15" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=572696332]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button16" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=437188453]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button17" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1649567271]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button18" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1193251586]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button19" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1242856764]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button20" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=352103669]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button21" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=901755361]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button22" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=915596122]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button23" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1307228992]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button24" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1246819143]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button25" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1238593910]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button26" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1916795750]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button27" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1551927905]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button28" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=158291502]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button29" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=883208972]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button30" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=612977350]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button31" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1300727613]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button32" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=147686336]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button33" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1813895640]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button34" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=35217765]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button35" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1815783223]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button36" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1933442195]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button37" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1049871053]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button38" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1000073923]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button39" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=1943585286]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")
+
+[node name="Button40" type="Button" parent="MarginContainer/ScrollContainer/GridContainer" unique_id=270080855]
+light_mask = 28
+visibility_layer = 28
+layout_mode = 2
+icon = ExtResource("1_id7pt")
+script = ExtResource("2_m6juf")

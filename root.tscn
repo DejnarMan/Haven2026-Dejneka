@@ -1,43 +1,24 @@
 [gd_scene format=3 uid="uid://bu54sxua0ykhk"]
 
-<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://bhyctoxdkruw4" path="res://slime.tscn" id="1_pq8q7"]
 [ext_resource type="PackedScene" uid="uid://crq4efxyv1nwc" path="res://encounter.tscn" id="2_28aoi"]
 [ext_resource type="PackedScene" uid="uid://cn15pyl70x4bd" path="res://action_map.tscn" id="3_vvh5c"]
 [ext_resource type="PackedScene" uid="uid://b5baaduk10vf6" path="res://map_window.tscn" id="4_28aoi"]
-=======
-[ext_resource type="Script" uid="uid://csx0oek0akawv" path="res://root.gd" id="1_28aoi"]
-[ext_resource type="PackedScene" uid="uid://bhyctoxdkruw4" path="res://slime.tscn" id="4_jnlp7"]
-[ext_resource type="PackedScene" uid="uid://dp0oy4uhcwvam" path="res://map_part_1.tscn" id="5_jnlp7"]
-[ext_resource type="PackedScene" uid="uid://bv4yp84qdioca" path="res://map_manager.tscn" id="6_l8v81"]
->>>>>>> d211852 (Revert "Rattus fully added")
 
 [node name="Root" type="Node2D" unique_id=430412141]
 
-<<<<<<< HEAD
 [node name="action_map" parent="." unique_id=890610197 instance=ExtResource("3_vvh5c")]
-=======
-[node name="Slime" parent="." unique_id=567918286 instance=ExtResource("4_jnlp7")]
->>>>>>> d211852 (Revert "Rattus fully added")
 unique_name_in_owner = true
 z_index = -1
-position = Vector2(-140, 0)
+position = Vector2(116, 212)
 
 [node name="Slime" parent="." unique_id=567918286 instance=ExtResource("1_pq8q7")]
 unique_name_in_owner = true
 position = Vector2(-140, 0)
 
-<<<<<<< HEAD
 [node name="Encounter" parent="Slime" unique_id=569277496 instance=ExtResource("2_28aoi")]
 position = Vector2(140, 0)
 
 [node name="map_window" parent="Slime" unique_id=784988639 instance=ExtResource("4_28aoi")]
 unique_name_in_owner = true
 position = Vector2(140, 0)
-=======
-[node name="map_part_1" parent="." unique_id=684138518 instance=ExtResource("5_jnlp7")]
-offset_left = -48.0
-offset_top = -118.0
-offset_right = -48.0
-offset_bottom = -118.0
->>>>>>> 05b1cb5 ( still tring to add a map)

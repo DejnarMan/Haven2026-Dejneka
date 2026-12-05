@@ -1,11 +1,7 @@
 [gd_scene format=3 uid="uid://bhyctoxdkruw4"]
 
 [ext_resource type="Script" uid="uid://x1ii2klft78c" path="res://slime.gd" id="1_5jc4t"]
-<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://cb21vncuhg2xu" path="res://sprites/UI/smerovaclo_01.png" id="2_5jc4t"]
-=======
-[ext_resource type="Texture2D" uid="uid://cb21vncuhg2xu" path="res://sprites/smerovaclo_01.png" id="2_5jc4t"]
->>>>>>> d211852 (Revert "Rattus fully added")
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2d52u"]
 load_path = "res://.godot/imported/SLime_all001.png-9f4bf4164c5bccf30ddd2a220cd45622.ctex"
@@ -90,7 +86,6 @@ shape = SubResource("RectangleShape2D_agkxp")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1814898924]
 libraries/ = SubResource("AnimationLibrary_jayke")
-<<<<<<< HEAD
 
 [node name="Pointer area" type="Area2D" parent="." unique_id=829721452]
 
@@ -99,5 +94,3 @@ shape = SubResource("CircleShape2D_15x6k")
 
 [connection signal="mouse_entered" from="Pointer area" to="." method="_on_pointer_area_mouse_entered"]
 [connection signal="mouse_exited" from="Pointer area" to="." method="_on_pointer_area_mouse_exited"]
-=======
->>>>>>> d211852 (Revert "Rattus fully added")
