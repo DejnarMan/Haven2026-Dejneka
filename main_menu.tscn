@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://y8sy5wsiw8xb"]
+
+[ext_resource type="Script" uid="uid://dc81mnuhn0hhy" path="res://main_menu.gd" id="1_8qtwp"]
+[ext_resource type="Texture2D" uid="uid://0g87libm58jf" path="res://sprites/intro_back.png" id="2_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://cuwrwmwoovp8t" path="res://sprites/intro_mid.png" id="3_0o4t1"]
+[ext_resource type="Texture2D" uid="uid://r3dlebac4nt4" path="res://sprites/intro_front.png" id="4_0k4wn"]
+[ext_resource type="Texture2D" uid="uid://2n14cjcrliex" path="res://sprites/buttons/button_1.png" id="5_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://8fho40r1oc27" path="res://sprites/buttons/button_2_houba.png" id="6_iotk1"]
+[ext_resource type="Texture2D" uid="uid://bp0bwvgk3313" path="res://sprites/buttons/button_extras.png" id="7_w44g7"]
+[ext_resource type="Texture2D" uid="uid://cy8xeyndd3rvk" path="res://sprites/buttons/button_exit.png" id="8_cm266"]
+
+[node name="Main menu" type="Control" unique_id=1810276257]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8qtwp")
+
+[node name="Back" type="TextureRect" parent="." unique_id=207456873]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("2_dy7ct")
+expand_mode = 1
+
+[node name="Mid" type="TextureRect" parent="." unique_id=1386535808]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("3_0o4t1")
+expand_mode = 1
+
+[node name="Front" type="TextureRect" parent="." unique_id=481314668]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("4_0k4wn")
+expand_mode = 1
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=1095490714]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 87.0
+offset_right = 192.0
+offset_bottom = 295.0
+
+[node name="Continue" type="TextureButton" parent="Buttons" unique_id=1742711431]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("5_j5v2v")
+
+[node name="New game" type="TextureButton" parent="Buttons" unique_id=2024693949]
+layout_mode = 2
+texture_normal = ExtResource("6_iotk1")
+
+[node name="Settings" type="TextureButton" parent="Buttons" unique_id=351251315]
+layout_mode = 2
+texture_normal = ExtResource("6_iotk1")
+
+[node name="Extras" type="TextureButton" parent="Buttons" unique_id=540203319]
+layout_mode = 2
+texture_normal = ExtResource("7_w44g7")
+
+[node name="Quit" type="TextureButton" parent="Buttons" unique_id=152241235]
+layout_mode = 2
+texture_normal = ExtResource("8_cm266")
+
+[connection signal="pressed" from="Buttons/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="Buttons/New game" to="." method="_on_new_game_pressed"]
+[connection signal="pressed" from="Buttons/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Buttons/Extras" to="." method="_on_extras_pressed"]
+[connection signal="pressed" from="Buttons/Quit" to="." method="_on_quit_pressed"]
