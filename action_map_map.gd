@@ -27,9 +27,9 @@ func _ready():
 	pass
 
 func _process(_delta):
-	if Input.is_action_just_pressed("zoom_in"): %Camera2D.zoom *= 1.2
-	if Input.is_action_just_pressed("zoom_out"): %Camera2D.zoom /= 1.2
-	if Input.is_action_just_pressed("action_map_visible"): 
+	if Input.is_action_just_pressed("zoom_in") and visible: %Camera2D.zoom *= 1.2
+	if Input.is_action_just_pressed("zoom_out") and visible: %Camera2D.zoom /= 1.2
+	if Input.is_action_just_pressed("action_map_visible"):
 		visible = not visible
 		if visible: %Slime.state = "Paused"
 		else: %Slime.state = "Encounter"

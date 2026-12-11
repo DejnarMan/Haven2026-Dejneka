@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://crq4efxyv1nwc" path="res://encounter.tscn" id="2_28aoi"]
 [ext_resource type="PackedScene" uid="uid://cn15pyl70x4bd" path="res://action_map.tscn" id="3_vvh5c"]
 [ext_resource type="PackedScene" uid="uid://b5baaduk10vf6" path="res://map_window.tscn" id="4_28aoi"]
+[ext_resource type="PackedScene" uid="uid://cer4bifey6xl0" path="res://map_random.tscn" id="5_jnlp7"]
+[ext_resource type="Script" uid="uid://bh64gtbrq8id8" path="res://map_random.gd" id="6_l8v81"]
+[ext_resource type="PackedScene" uid="uid://bq4ym15vihewx" path="res://escmenu.tscn" id="7_vyht1"]
 
 [node name="Root" type="Node2D" unique_id=430412141]
 
@@ -21,4 +24,16 @@ position = Vector2(140, 0)
 
 [node name="map_window" parent="Slime" unique_id=784988639 instance=ExtResource("4_28aoi")]
 unique_name_in_owner = true
+visible = false
 position = Vector2(140, 0)
+
+[node name="map" parent="Slime" unique_id=579574605 instance=ExtResource("5_jnlp7")]
+visible = false
+offset_left = -180.0
+offset_top = -180.0
+offset_right = 460.0
+offset_bottom = 177.0
+script = ExtResource("6_l8v81")
+
+[node name="Escmenu" parent="Slime" unique_id=1737565875 instance=ExtResource("7_vyht1")]
+visible = false

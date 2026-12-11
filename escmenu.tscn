@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bq4ym15vihewx"]
+
+[ext_resource type="Script" uid="uid://dbdq6lkqc63yx" path="res://escmenu.gd" id="1_s03j3"]
+
+[node name="Escmenu" type="Control" unique_id=1737565875]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s03j3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1090081712]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Continue" type="Button" parent="VBoxContainer" unique_id=1195933695]
+layout_mode = 2
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=1066105705]
+layout_mode = 2
+
+[node name="Save & exit" type="Button" parent="VBoxContainer" unique_id=1832017738]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Save & exit" to="." method="_on_save__exit_pressed"]
