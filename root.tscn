@@ -28,6 +28,7 @@ visible = false
 position = Vector2(140, 0)
 
 [node name="Random_map" parent="Slime" unique_id=1693507566 instance=ExtResource("5_vyht1")]
+visible = false
 offset_left = -180.0
 offset_top = -180.0
 offset_right = 460.0

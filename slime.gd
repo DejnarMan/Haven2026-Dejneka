@@ -1,10 +1,10 @@
 extends CharacterBody2D
 
 
-var paneled = false
-const SPEED = 300.0
-const JUMP_VELOCITY = -10.0
-const SMALL_JUMP_VELOCITY = -400
+var paneled := false
+const SPEED := 300.0
+const JUMP_VELOCITY := -10.0
+const SMALL_JUMP_VELOCITY := -400
 var state :String= "Encounter"
 var mouse_pos: Vector2= Vector2.ZERO
 var starting_mouse_pos: Vector2 = Vector2.ZERO
@@ -13,8 +13,11 @@ var mouse_distance: float= 0
 var encounter :bool = true
 var HP :int = 100
 var TP_pos :Vector2 = Vector2.ZERO
-var DMG = 10
-var mouse_pointing = false
+var DMG := 10
+var mouse_pointing := false
+const BASE_JUMP_COUNT = 5
+var jump_count := 5
+var slime_turn := true
 func _ready() -> void:
 	add_to_group("slime")
 func _physics_process(delta: float) -> void:
@@ -48,16 +51,23 @@ func _physics_process(delta: float) -> void:
 				var index_to_frame = {0:1,1:5,2:0,3:4,4:3,5:6,6:2,7:7,8:1}
 				$Icon.frame = index_to_frame[index]
 			else: $Icon.frame = 8
-			if Input.is_action_just_pressed("aim") and mouse_pointing: 
+			if Input.is_action_just_pressed("aim") and mouse_pointing and jump_count > 0: 
+				jump_count -= 1
 				state = "Jumping"
 				starting_mouse_pos = get_global_mouse_position()
+			
 				
-				
-				
+	
+func end_turn():
+	print("turn_ended")
+	jump_count = BASE_JUMP_COUNT
+	global_position = Vector2(-140,0)
+	velocity = Vector2(0,0)
 func _on_pointer_area_mouse_entered():
 	mouse_pointing = true
 func _on_pointer_area_mouse_exited():
 	mouse_pointing = false
+	
 #		"Movement":
 #			$Pointer.visible = false
 #			var velocity_now := velocity

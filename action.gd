@@ -11,6 +11,6 @@ func _on_area_2d_body_entered(body):
 	if body is CharacterBody2D:
 		match type:
 			"Basic attack":
-				print("attacked")
+				%Slime.chosen_enemy
 			"Basic heal":
 				print("heald")

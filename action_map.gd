@@ -52,7 +52,6 @@ func create_action():
 		spawning_action.type = action[0]
 		spawning_action.global_position = action[-1]
 		add_child.call_deferred(spawning_action)
-	print(generated_action_list)
 func generate_actions():
 	for action in action_list:
 		var buffer_list = []

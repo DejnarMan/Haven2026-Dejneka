@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dax17sixmuvxn"]
 
-[ext_resource type="Script" uid="uid://3mxamg0n8xkq" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Script" uid="uid://cc0x5rut700fg" path="res://enemy.gd" id="1_4gyqm"]
 [ext_resource type="Texture2D" uid="uid://cl7y2gwstau8r" path="res://sprites/SLime_all001.png" id="2_qi2p4"]
 
 [node name="enemy" type="Node2D" unique_id=199275279]
