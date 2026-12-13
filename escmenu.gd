@@ -11,9 +11,13 @@ func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("escape") and not escapemenu_enabled:
 		visible = true
 		escapemenu_enabled = true
+		%Slime.paneled = true
+		%Slime.state = "Paused"
 	elif Input.is_action_just_pressed("escape") and escapemenu_enabled:
 		visible = false
 		escapemenu_enabled = false
+		%Slime.paneled = false
+		%Slime.state = "Encounter"
 func _on_continue_pressed() -> void:
 	if escapemenu_enabled:
 		visible = false

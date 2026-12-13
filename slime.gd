@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 
+var paneled = false
 const SPEED = 300.0
 const JUMP_VELOCITY = -10.0
 const SMALL_JUMP_VELOCITY = -400

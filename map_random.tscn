@@ -26,6 +26,8 @@ theme_override_constants/margin_bottom = 8
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=1833423059]
 material = SubResource("CanvasItemMaterial_1viog")
 layout_mode = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
 
 [node name="GridContainer" type="GridContainer" parent="MarginContainer/ScrollContainer" unique_id=442197816]
 visibility_layer = 7

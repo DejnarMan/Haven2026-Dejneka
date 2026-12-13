@@ -2,7 +2,6 @@ extends Node2D
 var small_boulder  		:= preload("res://small_boulder.tscn")
 var medium_boulder  	:= preload("res://medium_boulder.tscn")
 var action_node			:= preload("res://action.tscn")
-var cloud_node			:= preload("res://cloud.tscn")
 const SMALL_BOULDER_RAD	:= 40
 const MEDIUM_BOULDER_RAD:= 60 
 var rnd 				:= RandomNumberGenerator.new()
@@ -39,6 +38,7 @@ func create_boulders():
 		add_child.call_deferred(spawning_boulder)
 func generate_boulders():
 	for i in range(1000):
+		radius_now = STARTING_RADIUS + i
 		for j in range(tryes_per_pixel):
 			var rnd_boulder_angle = rnd.randf_range(0,2*PI)
 			var boulder_pos = Vector2(cos(rnd_boulder_angle),sin(rnd_boulder_angle))*radius_now
@@ -46,13 +46,13 @@ func generate_boulders():
 			else:				boulder_to_spawn = "medium_boulder"
 			if is_position_free_boulder(boulder_pos,radius_dictionary[boulder_to_spawn]):
 				boulders.append([boulder_pos,boulder_to_spawn])
-		radius_now = STARTING_RADIUS + i
 func create_action():
 	for action in generated_action_list:
 		var spawning_action = action_node.instantiate()
 		spawning_action.type = action[0]
 		spawning_action.global_position = action[-1]
 		add_child.call_deferred(spawning_action)
+	print(generated_action_list)
 func generate_actions():
 	for action in action_list:
 		var buffer_list = []

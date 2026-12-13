@@ -1,8 +1,9 @@
 extends Node2D
+var paneled = false
+var enabled
 var small_boulder  		:= preload("res://small_boulder.tscn")
 var medium_boulder  	:= preload("res://medium_boulder.tscn")
 var action_node			:= preload("res://action.tscn")
-var cloud_node			:= preload("res://cloud.tscn")
 const SMALL_BOULDER_RAD	:= 40
 const MEDIUM_BOULDER_RAD:= 60 
 var rnd 				:= RandomNumberGenerator.new()
@@ -27,12 +28,19 @@ func _ready():
 	pass
 
 func _process(_delta):
-	if Input.is_action_just_pressed("zoom_in") and visible: %Camera2D.zoom *= 1.2
-	if Input.is_action_just_pressed("zoom_out") and visible: %Camera2D.zoom /= 1.2
-	if Input.is_action_just_pressed("action_map_visible"):
-		visible = not visible
-		if visible: %Slime.state = "Paused"
-		else: %Slime.state = "Encounter"
+	paneled = %Slime.paneled
+	if Input.is_action_just_pressed("zoom_in") and enabled: %Camera2D.zoom *= 1.2
+	if Input.is_action_just_pressed("zoom_out") and enabled: %Camera2D.zoom /= 1.2
+	if (Input.is_action_just_pressed("action_map_visible") and enabled and paneled) or Input.is_action_just_pressed("escape"):
+		visible = false
+		%Slime.paneled = false
+		enabled = false
+		%Slime.state = "Encounter"
+	elif Input.is_action_just_pressed("action_map_visible") and not paneled:
+		visible = true
+		%Slime.paneled = true
+		enabled = true
+		%Slime.state = "Paused"
 func create_boulders():
 	for boulder in boulders:
 		if boulder[1] == "small_boulder":
