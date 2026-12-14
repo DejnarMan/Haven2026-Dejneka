@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-var paneled := false
+
 const SPEED := 300.0
 const JUMP_VELOCITY := -10.0
 const SMALL_JUMP_VELOCITY := -400
@@ -11,12 +11,16 @@ var starting_mouse_pos: Vector2 = Vector2.ZERO
 var mouse_vector: Vector2 = Vector2.ZERO
 var mouse_distance: float= 0
 var encounter :bool = true
-var HP :int = 100
 var TP_pos :Vector2 = Vector2.ZERO
-var DMG := 10
-var mouse_pointing := false
+
+const base_airtime := 3
+var airtime :float
+
 const BASE_JUMP_COUNT = 5
 var jump_count := 5
+
+var paneled := false
+var mouse_pointing := false
 var slime_turn := true
 func _ready() -> void:
 	add_to_group("slime")
@@ -45,24 +49,41 @@ func _physics_process(delta: float) -> void:
 				var collider = get_last_slide_collision()
 				velocity = velocity_now.bounce(collider.get_normal())
 			if not is_on_floor() and velocity != Vector2.ZERO:
-				$AnimationPlayer.stop()
-				var angle = snapped(velocity.angle(), PI / 4)
-				var index = wrapi(roundi(angle / (PI / 4)), 0, 8)
-				var index_to_frame = {0:1,1:5,2:0,3:4,4:3,5:6,6:2,7:7,8:1}
-				$Icon.frame = index_to_frame[index]
-			else: $Icon.frame = 8
-			if Input.is_action_just_pressed("aim") and mouse_pointing and jump_count > 0: 
+				in_air_animation()
+				airtime -= delta
+			else:
+				$Icon.frame = 8
+			if airtime <= 0 and jump_count == 0:
+				end_turn()
+			elif airtime <= 0:
+				restart()
+				airtime = base_airtime
+			if Input.is_action_just_pressed("aim") and mouse_pointing and jump_count > 0 and Global.target_enemy != null: 
 				jump_count -= 1
 				state = "Jumping"
 				starting_mouse_pos = get_global_mouse_position()
-			
+				airtime = base_airtime
+			if Input.is_action_just_pressed("restart"):
+				restart()
 				
-	
 func end_turn():
 	print("turn_ended")
 	jump_count = BASE_JUMP_COUNT
-	global_position = Vector2(-140,0)
+	airtime = base_airtime
+	global_position = %action_map.starting_pos
+	velocity = Vector2.ZERO
+	Global.player_turn = false
+	Global.enemy_turn = true
+func restart():
+	print("restarted")
+	global_position = %action_map.starting_pos
 	velocity = Vector2(0,0)
+func in_air_animation():
+	$AnimationPlayer.stop()
+	var angle = snapped(velocity.angle(), PI / 4)
+	var index = wrapi(roundi(angle / (PI / 4)), 0, 8)
+	var index_to_frame = {0:1,1:5,2:0,3:4,4:3,5:6,6:2,7:7,8:1}
+	$Icon.frame = index_to_frame[index]
 func _on_pointer_area_mouse_entered():
 	mouse_pointing = true
 func _on_pointer_area_mouse_exited():

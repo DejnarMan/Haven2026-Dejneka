@@ -15,6 +15,7 @@ var generated_action_list= []
 var spawning_boulder
 var boulder_to_spawn
 var actions
+@onready var starting_pos = $Spawn.global_position
 func _ready():
 	rnd.randomize()
 	generate_boulders()

@@ -1,12 +1,23 @@
 [gd_scene format=3 uid="uid://dax17sixmuvxn"]
 
 [ext_resource type="Script" uid="uid://cc0x5rut700fg" path="res://enemy.gd" id="1_4gyqm"]
-[ext_resource type="Texture2D" uid="uid://cl7y2gwstau8r" path="res://sprites/SLime_all001.png" id="2_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://2n14cjcrliex" path="res://sprites/buttons/button_1.png" id="2_4gyqm"]
 
 [node name="enemy" type="Node2D" unique_id=199275279]
 script = ExtResource("1_4gyqm")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=44246640]
-texture = ExtResource("2_qi2p4")
-hframes = 8
-vframes = 8
+[node name="enemy_sprite" type="TextureButton" parent="." unique_id=63490551]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -16.0
+offset_right = 48.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_4gyqm")
+
+[connection signal="pressed" from="enemy_sprite" to="." method="_on_enemy_sprite_pressed"]
