@@ -6,6 +6,7 @@ func _ready():
 	add_to_group("enemies")
 	for i in get_tree().get_nodes_in_group("enemies"):
 		order_number += 1
+	
 func _process(_delta):
 	if Global.enemy_turn:
 		Global.slime_HP -= DMG
