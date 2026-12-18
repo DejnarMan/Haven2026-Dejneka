@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bsvy1t3b35cc6"]
+
+[ext_resource type="AudioStream" uid="uid://bhtyv5efs63pi" path="res://sounds/soundtrack_1.mp3" id="1_14doj"]
+
+[node name="soundtrack" type="Node2D" unique_id=1503827705]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1611075929]
+stream = ExtResource("1_14doj")
+parameters/looping = true
