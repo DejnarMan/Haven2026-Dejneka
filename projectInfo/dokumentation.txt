@@ -1,0 +1,33 @@
+var - definuje proměnnou
+class - definuje klass
+func - vytváření funkcí
+void - funkce nic nevrací
+_ready() - funguje je jednou při načtení scény
+_proces(delta) - funguje opakovaně do závorek se muže psát
+delta - čas mezi jednotlivými snímky
+Input - class který zpracovává vstupné údaje jako tlačítka
+example:
+
+func _process(delta):
+	if %Slime.zooming and Input.is_action_just_pressed("zommin"):
+		zoom *= 1.1
+	elif %Slime.zooming and Input.is_action_just_pressed("zoomout"):
+		zoom *= 0.9
+
+Vector2D - určuje polohu a směr v 2D prostoru
+global_position - pozice na ploše 
+position - pozice vůči parent node
+randi_range(n,m) - nahodné celé číslo od n do m 
+"Jumping":
+			$Pointer.visible = true
+			mouse_pos = get_global_mouse_position()
+			mouse_vector = mouse_pos - starting_mouse_pos
+			if Input.is_action_just_released("aim"): 
+				mouse_vector = mouse_vector.normalized()
+				mouse_distance = starting_mouse_pos.distance_to(mouse_pos)
+				if mouse_distance >= 20: mouse_distance = 20
+				velocity.y = mouse_vector.y * mouse_distance * JUMP_VELOCITY
+				velocity.x = mouse_vector.x * mouse_distance * JUMP_VELOCITY
+				if encounter: state = "Encounter"
+				else: state = "Movement" 
+			$Pointer.rotation = (-mouse_vector).angle()
