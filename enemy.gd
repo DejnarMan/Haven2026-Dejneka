@@ -1,18 +1,68 @@
 extends "res://enemies.gd"
-var HP = 30
-var order_number = -1
-var DMG = 10
+var HP
+var order_number = 0
+var DMG
+var encounter_type
+var enemy
+var enemy_count
+var real_order_num = 0
 func _ready():
 	add_to_group("enemies")
 	for i in get_tree().get_nodes_in_group("enemies"):
 		order_number += 1
+func new_enc(type):
 	
+	encounter_type = ENCOUNTERS[Global.encounter_type_rand]
+	enemy_count = len(encounter_type)
+	print(enemy_count)
+	Global.enemy_count = enemy_count
+	match enemy_count:
+		1:
+			if order_number == 3:
+				enemy = ENEMY_TYPES[encounter_type[real_order_num-1][0]]
+			else:
+				enemy = null
+		2:
+			if order_number == 2 or order_number == 4:
+				enemy = ENEMY_TYPES[encounter_type[real_order_num-1][0]]
+			else: 
+				enemy = null
+		3:
+			if order_number == 1 or order_number == 3 or order_number == 5:
+				real_order_num += 1
+				enemy = ENEMY_TYPES[encounter_type[real_order_num-1][0]]
+			else: 
+				enemy = null
+		4:
+			if order_number == 1 or order_number == 2 or order_number == 4 or order_number == 5:
+				enemy = ENEMY_TYPES[encounter_type[real_order_num-1][0]]
+			else: 
+				enemy = null
+		5:
+			enemy = ENEMY_TYPES[encounter_type[real_order_num-1][0]]
+	if enemy != null:
+		$enemy_sprite.change_texture(enemy["Sprite"])
+		$enemy_sprite.disabled = false
+		HP = enemy["HP"]
+		DMG = enemy["DMG"]
+	elif enemy == null:
+		$enemy_sprite.change_texture(null)
+		$enemy_sprite.disabled = true
+func die():
+	Global.target_enemy = null
+	$enemy_sprite.change_texture(null)
+	$enemy_sprite.disabled = true
+	enemy = null
+	Global.enemy_count -= 1
 func _process(_delta):
+	if Global.enemy_count == 0:
+		Global.end_encounter()
+		Global.enemy_count = null
+	if enemy != null: 
+		if HP <= 0: die()
 	if Global.enemy_turn:
 		Global.slime_HP -= DMG
 		Global.enemy_turn = false
 		Global.player_turn = true 
-
-	print(HP,order_number)
 func _on_enemy_sprite_pressed():
 	Global.iter_enemy(order_number)

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cc0x5rut700fg" path="res://enemy.gd" id="1_4gyqm"]
 [ext_resource type="Texture2D" uid="uid://2n14cjcrliex" path="res://sprites/buttons/button_1.png" id="2_4gyqm"]
+[ext_resource type="Script" uid="uid://7ifc64j4qcs1" path="res://enemy_sprite.gd" id="3_qi2p4"]
 
 [node name="enemy" type="Node2D" unique_id=199275279]
 script = ExtResource("1_4gyqm")
@@ -19,5 +20,6 @@ offset_bottom = 16.0
 grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("2_4gyqm")
+script = ExtResource("3_qi2p4")
 
 [connection signal="pressed" from="enemy_sprite" to="." method="_on_enemy_sprite_pressed"]

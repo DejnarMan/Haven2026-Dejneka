@@ -3,7 +3,8 @@
 [ext_resource type="Script" uid="uid://blxdonjxojf1t" path="res://encounter.gd" id="1_h2y7j"]
 [ext_resource type="Texture2D" uid="uid://c7ea3l4klmehm" path="res://sprites/locations/loc_placeholder.png" id="1_ubu8l"]
 [ext_resource type="Texture2D" uid="uid://2n14cjcrliex" path="res://sprites/buttons/button_1.png" id="2_843cr"]
-[ext_resource type="PackedScene" uid="uid://dax17sixmuvxn" path="res://enemy.tscn" id="4_0lkvu"]
+[ext_resource type="Texture2D" uid="uid://dtvomc1advaxs" path="res://sprites/bckgrnd_action_WIP.png" id="3_0lkvu"]
+[ext_resource type="PackedScene" uid="uid://dax17sixmuvxn" path="res://enemy.tscn" id="5_acy04"]
 
 [node name="Encounter" type="Node2D" unique_id=569277496]
 script = ExtResource("1_h2y7j")
@@ -11,19 +12,33 @@ script = ExtResource("1_h2y7j")
 [node name="LocPlaceholder" type="Sprite2D" parent="." unique_id=1177161964]
 texture = ExtResource("1_ubu8l")
 
+[node name="BckgrndActionWip" type="Sprite2D" parent="." unique_id=501063096]
+position = Vector2(180, 1.2874603e-05)
+scale = Vector2(0.7777777, 1.2857143)
+texture = ExtResource("3_0lkvu")
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=242918690]
 
 [node name="turn_button" type="TextureButton" parent="." unique_id=1051823603]
-offset_left = 59.0
-offset_top = 130.0
-offset_right = 99.0
-offset_bottom = 170.0
+offset_left = 26.0
+offset_top = 141.0
+offset_right = 122.0
+offset_bottom = 173.0
 texture_normal = ExtResource("2_843cr")
 
-[node name="enemy" parent="." unique_id=199275279 instance=ExtResource("4_0lkvu")]
-position = Vector2(134, 79)
+[node name="enemy" parent="." unique_id=199275279 instance=ExtResource("5_acy04")]
+position = Vector2(75, 114)
 
-[node name="enemy2" parent="." unique_id=918330975 instance=ExtResource("4_0lkvu")]
-position = Vector2(247, 79)
+[node name="enemy2" parent="." unique_id=1629523193 instance=ExtResource("5_acy04")]
+position = Vector2(137, 130)
+
+[node name="enemy3" parent="." unique_id=240099046 instance=ExtResource("5_acy04")]
+position = Vector2(186, 140)
+
+[node name="enemy4" parent="." unique_id=1215960379 instance=ExtResource("5_acy04")]
+position = Vector2(233, 137)
+
+[node name="enemy5" parent="." unique_id=2070880065 instance=ExtResource("5_acy04")]
+position = Vector2(294, 127)
 
 [connection signal="pressed" from="turn_button" to="." method="_on_turn_button_pressed"]

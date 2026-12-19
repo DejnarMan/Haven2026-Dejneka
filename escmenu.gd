@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 		visible = false
 		escapemenu_enabled = false
 		%Slime.paneled = false
-		%Slime.state = "Encounter"
+		%Slime.state = "Encounterw"
 func _on_continue_pressed() -> void:
 	if escapemenu_enabled:
 		visible = false

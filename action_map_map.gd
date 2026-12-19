@@ -28,17 +28,16 @@ func _ready():
 	pass
 
 func _process(_delta):
-	paneled = %Slime.paneled
 	if Input.is_action_just_pressed("zoom_in") and enabled: %Camera2D.zoom *= 1.2
 	if Input.is_action_just_pressed("zoom_out") and enabled: %Camera2D.zoom /= 1.2
-	if (Input.is_action_just_pressed("action_map_visible") and enabled and paneled) or Input.is_action_just_pressed("escape"):
+	if (Input.is_action_just_pressed("action_map_visible") and enabled and Global.paneled) or Input.is_action_just_pressed("escape"):
 		visible = false
-		%Slime.paneled = false
+		Global.paneled = false
 		enabled = false
 		%Slime.state = "Encounter"
-	elif Input.is_action_just_pressed("action_map_visible") and not paneled:
+	elif Input.is_action_just_pressed("action_map_visible") and not Global.paneled:
 		visible = true
-		%Slime.paneled = true
+		Global.paneled = true
 		enabled = true
 		%Slime.state = "Paused"
 func create_boulders():

@@ -4,10 +4,12 @@ var row_count := 5
 var row_list :Array
 var active_row
 var active_row_pos_num :int
+var enabled = false
 @onready var control := $MarginContainer/ScrollContainer/Control
 @onready var vertical_cont := $MarginContainer/ScrollContainer/Control/VBoxContainer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	add_to_group("random_map")
 	control.custom_minimum_size.y = row_count * 100
 	for i in range(row_count):
 		var spawning_row = map_row.instantiate()
@@ -16,7 +18,17 @@ func _ready() -> void:
 	active_row = row_list[-1]
 	active_row_pos_num = -1
 	active_row.enable_buttons(true)
-
+func _process(delta):
+	if (Input.is_action_just_pressed("open_random_map") and enabled and Global.paneled) or Input.is_action_just_pressed("escape"):
+		visible = false
+		Global.paneled = false
+		enabled = false
+		%Slime.state = "Encounter"
+	elif Input.is_action_just_pressed("open_random_map") and not Global.paneled:
+		visible = true
+		Global.paneled = true
+		enabled = true
+		%Slime.state = "Paused"
 func change_row():
 	active_row.enable_buttons(false)
 	active_row_pos_num -= 1

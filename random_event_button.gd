@@ -10,9 +10,9 @@ func _ready() -> void:
 	var a = randi_range(0,100)
 	if a <= 20: 
 		button_type = "Shop"
-	elif a <= 50: 
+	else: 
 		button_type = "Enemy"
-	else:
-		button_type = "Elite"
+#	else:
+#		button_type = "Elite"
 	texture_normal = sprite
 	texture_normal.region = Rect2(SPRITE_CORDS[button_type][0]*SPRITE_SIZE,SPRITE_CORDS[button_type][1]*SPRITE_SIZE,SPRITE_SIZE,SPRITE_SIZE)
