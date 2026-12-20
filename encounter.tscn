@@ -26,6 +26,14 @@ offset_right = 122.0
 offset_bottom = 173.0
 texture_normal = ExtResource("2_843cr")
 
+[node name="Label" type="Label" parent="turn_button" unique_id=1112113121]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 5.0
+offset_right = 79.0
+offset_bottom = 28.0
+text = "end turn"
+
 [node name="enemy" parent="." unique_id=199275279 instance=ExtResource("5_acy04")]
 position = Vector2(75, 114)
 
@@ -40,5 +48,17 @@ position = Vector2(233, 137)
 
 [node name="enemy5" parent="." unique_id=2070880065 instance=ExtResource("5_acy04")]
 position = Vector2(294, 127)
+
+[node name="Label" type="Label" parent="." unique_id=1469946713]
+offset_left = -305.0
+offset_top = 147.0
+offset_right = -265.0
+offset_bottom = 170.0
+
+[node name="Label2" type="Label" parent="." unique_id=681161552]
+offset_left = -81.0
+offset_top = 146.0
+offset_right = -41.0
+offset_bottom = 169.0
 
 [connection signal="pressed" from="turn_button" to="." method="_on_turn_button_pressed"]

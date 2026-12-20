@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Everythink is slime"
+config/name="Slime prodigi"
 run/main_scene="uid://bu54sxua0ykhk"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://d2x83gjrskwud"

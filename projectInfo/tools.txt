@@ -1,1 +1,1 @@
-used tools: official godot documentation, reddit, chat gpt, claud AI, git, 
+used tools: official godot documentation, reddit, stack overflow chat gpt, claud AI, git, perplexity

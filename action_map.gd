@@ -7,7 +7,7 @@ const MEDIUM_BOULDER_RAD:= 60
 var rnd 				:= RandomNumberGenerator.new()
 const STARTING_RADIUS 	:= 100
 var radius_now			:= STARTING_RADIUS
-const tryes_per_pixel	:= 20
+const tryes_per_pixel	:= 10
 var radius_dictionary	:= {"small_boulder":SMALL_BOULDER_RAD,"medium_boulder":MEDIUM_BOULDER_RAD}
 var boulders 	:Array	 = []
 var action_list :Array	 = [["Basic attack",300,"up"],["Basic heal",300,"left"]]
@@ -59,9 +59,9 @@ func generate_actions():
 		while true:
 			var rnd_action_angle = rnd.randf_range(-PI/4,PI/4)
 			match action[-1]:
-				"up": rnd_action_angle += PI/2
-				"down": rnd_action_angle += PI
-				"left": rnd_action_angle += 3*PI/2
+				"down": rnd_action_angle += PI/2
+				"left": rnd_action_angle += PI
+				"up": rnd_action_angle += 3*PI/2
 			var action_pos = Vector2(cos(rnd_action_angle),sin(rnd_action_angle))*action[1]
 			if is_position_free_action(action_pos,5):
 				buffer_list = action
