@@ -41,4 +41,16 @@ position = Vector2(233, 137)
 [node name="enemy5" parent="." unique_id=2070880065 instance=ExtResource("5_acy04")]
 position = Vector2(294, 127)
 
+[node name="Label" type="Label" parent="." unique_id=1469946713]
+offset_left = -305.0
+offset_top = 147.0
+offset_right = -265.0
+offset_bottom = 170.0
+
+[node name="Label2" type="Label" parent="." unique_id=681161552]
+offset_left = -29.0
+offset_top = 146.0
+offset_right = 11.0
+offset_bottom = 169.0
+
 [connection signal="pressed" from="turn_button" to="." method="_on_turn_button_pressed"]

@@ -1,5 +1,6 @@
 extends "res://enemies.gd"
 var HP
+var max_HP
 var order_number = 0
 var DMG
 var encounter_type
@@ -44,25 +45,28 @@ func new_enc(type):
 		$enemy_sprite.change_texture(enemy["Sprite"])
 		$enemy_sprite.disabled = false
 		HP = enemy["HP"]
+		max_HP = enemy["HP"]
 		DMG = enemy["DMG"]
+		visible = true
 	elif enemy == null:
 		$enemy_sprite.change_texture(null)
 		$enemy_sprite.disabled = true
+		visible = false
 func die():
 	Global.target_enemy = null
 	$enemy_sprite.change_texture(null)
 	$enemy_sprite.disabled = true
 	enemy = null
 	Global.enemy_count -= 1
+	visible = false
 func _process(_delta):
 	if Global.enemy_count == 0:
 		Global.end_encounter()
 		Global.enemy_count = null
 	if enemy != null: 
+		$Label.text = "%d / %d" % [HP,max_HP]
 		if HP <= 0: die()
-	if Global.enemy_turn:
-		Global.slime_HP -= DMG
-		Global.enemy_turn = false
-		Global.player_turn = true 
 func _on_enemy_sprite_pressed():
 	Global.iter_enemy(order_number)
+func player_dmg_effects():
+	Global.slime_HP -= enemy["DMG"]
