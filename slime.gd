@@ -66,14 +66,20 @@ func _physics_process(delta: float) -> void:
 			if Input.is_action_just_pressed("restart"):
 				restart()
 				
+func new_enc():
+	jump_count = BASE_JUMP_COUNT
+	airtime = base_airtime
+	global_position = %action_map.starting_pos
+	velocity = Vector2.ZERO
 func end_turn():
 	print("turn_ended")
 	jump_count = BASE_JUMP_COUNT
 	airtime = base_airtime
 	global_position = %action_map.starting_pos
 	velocity = Vector2.ZERO
-	Global.player_turn = false
-	Global.enemy_turn = true
+	for enemy in get_tree().get_nodes_in_group("enemies"):
+		if enemy.enemy != null:
+			enemy.player_dmg_effects()
 func restart():
 	print("restarted")
 	global_position = %action_map.starting_pos
