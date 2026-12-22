@@ -69,7 +69,6 @@ offset_right = 79.0
 offset_bottom = 28.0
 text = "end turn"
 
-<<<<<<< HEAD
 [node name="Label3" type="Label" parent="." unique_id=1723673907]
 offset_left = -307.0
 offset_top = -170.0
@@ -78,6 +77,5 @@ offset_bottom = -137.0
 text = "N- encounter map
 M- action map"
 
-=======
->>>>>>> 0f31df57c0ca5299e3d0cb47132d9bc9e833fa72
+
 [connection signal="pressed" from="turn_button" to="." method="_on_turn_button_pressed"]
