@@ -3,26 +3,33 @@
 [ext_resource type="Script" uid="uid://dbwcy6x02cxok" path="res://map_row.gd" id="1_ivy64"]
 [ext_resource type="Texture2D" uid="uid://cl7y2gwstau8r" path="res://sprites/SLime_all001.png" id="2_jw1er"]
 [ext_resource type="Script" uid="uid://b4dv07dsikwpl" path="res://random_event_button.gd" id="3_krnob"]
+[ext_resource type="Texture2D" uid="uid://dgfwvwplwkv2n" path="res://sprites/buttons/Buttn_stone_001.png" id="4_jw1er"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iw0rp"]
 atlas = ExtResource("2_jw1er")
 region = Rect2(0, 0, 32, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivy64"]
+atlas = ExtResource("4_jw1er")
+region = Rect2(0, 0, 32, 0)
+
 [node name="Row1" type="HBoxContainer" unique_id=1718241471]
 custom_minimum_size = Vector2(0, 100)
+offset_right = 449.0
+offset_bottom = 100.0
 size_flags_vertical = 3
 script = ExtResource("1_ivy64")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=1556347306]
 layout_mode = 2
 size_flags_horizontal = 3
-texture_normal = SubResource("AtlasTexture_iw0rp")
 script = ExtResource("3_krnob")
 
 [node name="TextureButton2" type="TextureButton" parent="." unique_id=528156505]
 layout_mode = 2
 size_flags_horizontal = 3
 texture_normal = SubResource("AtlasTexture_iw0rp")
+texture_pressed = SubResource("AtlasTexture_ivy64")
 script = ExtResource("3_krnob")
 
 [node name="TextureButton3" type="TextureButton" parent="." unique_id=898029717]

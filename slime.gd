@@ -13,7 +13,7 @@ var mouse_distance: float= 0
 var encounter :bool = true
 var TP_pos :Vector2 = Vector2.ZERO
 
-const base_airtime := 3
+const base_airtime := 8
 var airtime :float
 
 const BASE_JUMP_COUNT = 5

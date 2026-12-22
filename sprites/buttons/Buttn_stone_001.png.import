@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0vvbhu1evo8s"
-path="res://.godot/imported/seklly_done_002.png-5831b8948e7b8aa60b76533f382d9a74.ctex"
+uid="uid://dgfwvwplwkv2n"
+path="res://.godot/imported/Buttn_stone_001.png-13f876f75f6a57f8074ed9665fb37a4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/enemy/seklly_done_002.png"
-dest_files=["res://.godot/imported/seklly_done_002.png-5831b8948e7b8aa60b76533f382d9a74.ctex"]
+source_file="res://sprites/buttons/Buttn_stone_001.png"
+dest_files=["res://.godot/imported/Buttn_stone_001.png-13f876f75f6a57f8074ed9665fb37a4f.ctex"]
 
 [params]
 

@@ -6,9 +6,10 @@ var active_row
 var active_row_pos_num :int
 var enabled = false
 @onready var control := $MarginContainer/ScrollContainer/Control
-@onready var vertical_cont := $MarginContainer/ScrollContainer/Control/VBoxContainer
+@onready var vertical_cont := $MarginContainer/ScrollContainer/Control/MarginContainer/VBoxContainer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	$MarginContainer/ScrollContainer/Control/NinePatchRect.size.y = row_count * 100
 	add_to_group("random_map")
 	control.custom_minimum_size.y = row_count * 100
 	for i in range(row_count):
