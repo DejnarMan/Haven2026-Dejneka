@@ -19,6 +19,41 @@ texture = ExtResource("3_0lkvu")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=242918690]
 
+[node name="enemy" parent="." unique_id=199275279 instance=ExtResource("5_acy04")]
+visible = false
+position = Vector2(77, 66)
+
+[node name="enemy2" parent="." unique_id=1629523193 instance=ExtResource("5_acy04")]
+visible = false
+z_index = 1
+position = Vector2(125, 88)
+
+[node name="enemy3" parent="." unique_id=240099046 instance=ExtResource("5_acy04")]
+visible = false
+z_index = 2
+position = Vector2(188, 112)
+
+[node name="enemy4" parent="." unique_id=1215960379 instance=ExtResource("5_acy04")]
+visible = false
+z_index = 1
+position = Vector2(232, 104)
+
+[node name="enemy5" parent="." unique_id=2070880065 instance=ExtResource("5_acy04")]
+visible = false
+position = Vector2(277, 76)
+
+[node name="Label" type="Label" parent="." unique_id=1469946713]
+offset_left = -305.0
+offset_top = 147.0
+offset_right = -265.0
+offset_bottom = 170.0
+
+[node name="Label2" type="Label" parent="." unique_id=681161552]
+offset_left = -81.0
+offset_top = 146.0
+offset_right = -41.0
+offset_bottom = 169.0
+
 [node name="turn_button" type="TextureButton" parent="." unique_id=1051823603]
 offset_left = 26.0
 offset_top = 141.0
@@ -33,32 +68,5 @@ offset_top = 5.0
 offset_right = 79.0
 offset_bottom = 28.0
 text = "end turn"
-
-[node name="enemy" parent="." unique_id=199275279 instance=ExtResource("5_acy04")]
-position = Vector2(75, 114)
-
-[node name="enemy2" parent="." unique_id=1629523193 instance=ExtResource("5_acy04")]
-position = Vector2(137, 130)
-
-[node name="enemy3" parent="." unique_id=240099046 instance=ExtResource("5_acy04")]
-position = Vector2(186, 140)
-
-[node name="enemy4" parent="." unique_id=1215960379 instance=ExtResource("5_acy04")]
-position = Vector2(233, 137)
-
-[node name="enemy5" parent="." unique_id=2070880065 instance=ExtResource("5_acy04")]
-position = Vector2(294, 127)
-
-[node name="Label" type="Label" parent="." unique_id=1469946713]
-offset_left = -305.0
-offset_top = 147.0
-offset_right = -265.0
-offset_bottom = 170.0
-
-[node name="Label2" type="Label" parent="." unique_id=681161552]
-offset_left = -81.0
-offset_top = 146.0
-offset_right = -41.0
-offset_bottom = 169.0
 
 [connection signal="pressed" from="turn_button" to="." method="_on_turn_button_pressed"]

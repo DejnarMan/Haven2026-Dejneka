@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0vvbhu1evo8s"
-path="res://.godot/imported/seklly_done_002.png-5831b8948e7b8aa60b76533f382d9a74.ctex"
+uid="uid://bg87od38fkv2v"
+path="res://.godot/imported/bubl001.png-3f8c56239711f3e609c3aceb3a69b34a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/enemy/seklly_done_002.png"
-dest_files=["res://.godot/imported/seklly_done_002.png-5831b8948e7b8aa60b76533f382d9a74.ctex"]
+source_file="res://sprites/buttons/bubl001.png"
+dest_files=["res://.godot/imported/bubl001.png-3f8c56239711f3e609c3aceb3a69b34a.ctex"]
 
 [params]
 

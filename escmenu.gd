@@ -13,15 +13,21 @@ func _process(delta: float) -> void:
 		escapemenu_enabled = true
 		%Slime.paneled = true
 		%Slime.state = "Paused"
+		for enemy in get_tree().get_nodes_in_group("enemies"):
+			enemy.escape(true)
 	elif Input.is_action_just_pressed("escape") and escapemenu_enabled:
 		visible = false
 		escapemenu_enabled = false
 		%Slime.paneled = false
-		%Slime.state = "Encounterw"
+		%Slime.state = "Encounter"
+		for enemy in get_tree().get_nodes_in_group("enemies"):
+			enemy.escape(false)
 func _on_continue_pressed() -> void:
 	if escapemenu_enabled:
 		visible = false
 		escapemenu_enabled = false
+		for enemy in get_tree().get_nodes_in_group("enemies"):
+			enemy.escape(false)
 
 
 func _on_settings_pressed() -> void:

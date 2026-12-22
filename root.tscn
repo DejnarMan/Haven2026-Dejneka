@@ -24,10 +24,12 @@ position = Vector2(140, 0)
 [node name="map_window" parent="Slime" unique_id=784988639 instance=ExtResource("4_28aoi")]
 unique_name_in_owner = true
 visible = false
+z_index = 9
 position = Vector2(140, 0)
 
 [node name="Random_map" parent="Slime" unique_id=1693507566 instance=ExtResource("5_vyht1")]
 visible = false
+z_index = 9
 offset_left = -180.0
 offset_top = -180.0
 offset_right = 460.0
@@ -35,3 +37,4 @@ offset_bottom = 180.0
 
 [node name="Escmenu" parent="Slime" unique_id=1737565875 instance=ExtResource("7_vyht1")]
 visible = false
+z_index = 10

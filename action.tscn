@@ -6,17 +6,59 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_15x6k"]
 radius = 20.0
 
+[sub_resource type="Animation" id="Animation_gjv8x"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_8ov6p"]
+resource_name = "bubl"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [1, 2]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f6lmb"]
+_data = {
+&"RESET": SubResource("Animation_gjv8x"),
+&"bubl": SubResource("Animation_8ov6p")
+}
+
 [node name="Action" type="Node2D" unique_id=1701105248]
 script = ExtResource("1_gjv8x")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1546196052]
 texture = ExtResource("2_8ov6p")
-hframes = 8
-vframes = 8
+hframes = 2
+vframes = 2
+frame = 1
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1747404812]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1628142011]
 shape = SubResource("CircleShape2D_15x6k")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1652137392]
+root_node = NodePath("../Sprite2D")
+libraries/ = SubResource("AnimationLibrary_f6lmb")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b5baaduk10vf6"]
 
 [ext_resource type="Script" uid="uid://boyt1we7aaoe3" path="res://action_map_map.gd" id="1_fjx8m"]
-[ext_resource type="Texture2D" uid="uid://cfma6k8lpo236" path="res://sprites/locations/background_3.png" id="3_fjx8m"]
+[ext_resource type="Texture2D" uid="uid://d4lw1rtmf3c6l" path="res://sprites/locations/background_L_001_pattern.png" id="2_qei4y"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_28aoi"]
 viewport_path = NodePath("SubViewportContainer/SubViewport")
@@ -40,13 +40,16 @@ render_target_update_mode = 4
 
 [node name="action_map_map" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=287061722]
 
-[node name="TextureRect" type="TextureRect" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=1884696730]
+[node name="Parallax2D" type="Parallax2D" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=1643309566]
+scroll_scale = Vector2(0.5, 0.5)
+repeat_size = Vector2(128, 128)
+repeat_times = 40
+
+[node name="TextureRect" type="TextureRect" parent="SubViewportContainer/SubViewport/action_map_map/Parallax2D" unique_id=980025540]
 z_index = -10
-offset_left = -1517.0
-offset_top = -1198.0
-offset_right = 1630.0
-offset_bottom = 1343.0
-texture = ExtResource("3_fjx8m")
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("2_qei4y")
 stretch_mode = 1
 
 [node name="Spawn" type="Marker2D" parent="SubViewportContainer/SubViewport/action_map_map" unique_id=1240929846]
